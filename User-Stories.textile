@@ -1,0 +1,29 @@
+h1. User Stories for Team Sliced/Dynamite
+
+h2. User Story 1: User Logon
+
+As a Simple Email user, I want to be able to login to my account and access my emails.
+
+*Priority-* High
+
+*Risk-* High
+
+*Core Feature*
+
+*Task Break Down*
+
+* Create form for user to enter account information
+ 
+* Create login button that will check provided information with what is in database
+    
+* if information matches the database take the user to their account main page
+
+**Acceptance Test**
+    
+# Click on Login button
+
+#2 Enter User information
+
+#3 If user information doesn't match records show error message
+
+#4 If user information matches records take to account home page
