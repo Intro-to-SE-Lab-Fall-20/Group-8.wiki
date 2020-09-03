@@ -74,4 +74,19 @@ As a Simple Email user, I want to search through and forward emails to other use
 
 *Task Breakdown*
 
-*
+* Create search bar
+* Create inbox that holds all received mail
+* Create filter function that only show mail that have keywords in search bar
+* Allow email in inbox to he highlighted when selected
+* Add forward button in received mail
+* Forward function will repeat Email Sending task, but copies the forward mail at the bottom of message
+
+**Acceptance Test**
+
+# Type keywords into search bar
+
+#2 Select desired mail in filtered inbox, if any
+
+#3 Open mail and select forward button
+
+#4 Compose and forward mail to desired recipient or show error
