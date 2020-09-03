@@ -91,7 +91,7 @@ As a Simple Email user, I want to search through and forward emails to other use
 
 #4 Compose and forward mail to desired recipient or show error
 
-h2. User Story 3: Send Attachments with Emails
+h2. User Story 4: Send Attachments with Emails
 
 As a Simple Email user, I want to send external attachments along with my emails.
 
