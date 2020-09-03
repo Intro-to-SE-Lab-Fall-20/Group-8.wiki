@@ -90,3 +90,32 @@ As a Simple Email user, I want to search through and forward emails to other use
 #3 Open mail and select forward button
 
 #4 Compose and forward mail to desired recipient or show error
+
+h2. User Story 3: Send Attachments with Emails
+
+As a Simple Email user, I want to send external attachments along with my emails.
+
+*Priority-* High
+
+*Risk-* High
+
+*Core Feature*
+
+*Task Breakdown*
+
+* Add attachment button to email composing function
+
+* Add function that selects and copies desired file(s) to email
+
+* Send copied file(s) with email to desired destination
+
+**Acceptance Test**
+
+# During email composition, click file attachment button.
+
+#2 User will be prompted to select a file to send with email.
+
+#3 Selected file will be copied to email.
+
+#4 Once the email is sent, the recipient will be able to download file attached to email
+
