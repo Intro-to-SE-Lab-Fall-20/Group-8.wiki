@@ -16,3 +16,7 @@ discussed issues due for first sprint, and distributed tasks to finish.
 
 # Meeting 9/3/2020 4:00PM
 
+# Meeting 9/8/2020 1:20PM
+
+discussed design of web page
+delegated web page mock-up tasks
