@@ -1,1 +1,0 @@
-![](file:///C:/Users/shorn/AppData/Local/Temp/Simple_Email_Mockup.pdf)
