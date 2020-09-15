@@ -20,3 +20,7 @@ discussed issues due for first sprint, and distributed tasks to finish.
 
 discussed design of web page.
 delegated web page mock-up tasks.
+
+# Meeting 9/15/2020
+
+designed class diagrams
