@@ -2,7 +2,7 @@ h1. User Stories for Team Sliced/Dynamite
 
 h2. User Story 1: User Logon
 
-As a Simple Email user, I want to be able to login to my account and access my emails.
+As a Simple Email user, I want to be able to login to my account..
 
 *Priority-* High
 
